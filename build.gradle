@@ -28,7 +28,7 @@ dependencies {
     implementation(files("depends/packetevents.jar"))
     implementation(project(':api'))
     implementation 'com.github.cryptomorin:XSeries:13.3.3'
-    implementation 'com.google.guava:guava:33.4.8-jre'
+    implementation 'com.google.guava:guava:33.5.0-jre'
     implementation 'com.google.code.gson:gson:2.13.1'
 
     compileOnly 'org.spigotmc:spigot-api:1.21.7-R0.1-SNAPSHOT'
